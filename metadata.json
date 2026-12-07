@@ -1,0 +1,6 @@
+{
+  "name": "Mumtaj Mods",
+  "description": "A private, PIN and biometric-protected text vault for securely storing personal notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

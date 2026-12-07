@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Mumtaj Mods</string>
+    <string name="vault_tagline">Private Text &amp; Notes Vault</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="developer_email">mtzgaming2066@gmail.com</string>
+    <string name="developer_phone">9700761186</string>
+    <string name="action_lock_vault">Lock Vault</string>
+    <string name="action_security_settings">Security &amp; Developer</string>
+    <string name="action_new_note">New Note</string>
+    <string name="action_save_note">Save</string>
+    <string name="action_delete_note">Delete Note</string>
+    <string name="action_back">Back</string>
+</resources>
